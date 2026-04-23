@@ -111,7 +111,7 @@ No security is perfect. If you discover a vulnerability, email `aryananandjha01@
 
 We will update this policy if we change how the app handles data. If a change materially reduces your privacy (for example, adding analytics), we will notify you in the app and require you to re-accept before continuing.
 
-The version history of this document is public on GitHub at `https://github.com/aryananandjha/Singularities-AI1/blob/main/docs/privacy-policy.md` so you can diff past versions.
+The version history of this document is public on GitHub at `https://github.com/aryananandjha/singularities-privacy/blob/main/index.md` so you can diff past versions.
 
 ## 11. Contact
 
